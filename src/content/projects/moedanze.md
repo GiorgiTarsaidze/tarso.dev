@@ -10,9 +10,9 @@ order: 1
 metrics:
   - value: "20.7K"
     label: "peak daily users"
-  - value: "~580K"
-    label: "exam drives in 3 weeks"
-  - value: "3M+"
+  - value: "700K+"
+    label: "drives started"
+  - value: "~4M"
     label: "organic video views"
 ---
 
