@@ -10,7 +10,7 @@ export const SOCIAL = {
   linkedin: 'https://www.linkedin.com/in/giorgi-tarsaidze-57a44a26a/',
   github: 'https://github.com/GiorgiTarsaidze',
   email: 'mailto:tarsaidzeg@gmail.com',
-  youtube: 'https://www.youtube.com/@codequestwithtarso',
+  youtube: 'https://www.youtube.com/@tarsodevjourney',
   twitter: 'https://x.com/tarsoquest',
   instagram: 'https://www.instagram.com/tarsodev/',
 };
